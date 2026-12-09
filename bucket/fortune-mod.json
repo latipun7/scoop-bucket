@@ -10,10 +10,7 @@
         }
     },
     "bin": [
-        "bin\\fortune.exe",
-        "bin\\strfile.exe",
-        "bin\\unstr.exe",
-        "bin\\rot.exe"
+        "fortune.cmd"
     ],
     "checkver": {
         "github": "https://github.com/latipun7/fortune-mod-windows-builder",
